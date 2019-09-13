@@ -1,7 +1,6 @@
 **Welcome to the pka-calculations wiki!**
 
+The pka-calculations github project describes software, tools, databases and modern literature resources for acid dissociation constant (pKa) calculations. 
 <p align="center">
-  <img width="320" height="300" src="https://user-images.githubusercontent.com/2569565/64833979-e972c600-d594-11e9-98c8-c7f296f63c8a.png">
+  <img  src="https://user-images.githubusercontent.com/2569565/64834162-a2390500-d595-11e9-8d27-87c9ebc2fe41.png">
 </p>
-
-![3D mol](https://user-images.githubusercontent.com/2569565/64833979-e972c600-d594-11e9-98c8-c7f296f63c8a.png)
