@@ -1,7 +1,6 @@
 Many pka values have been published in the literature and were subsequently collected by researchers and curators in larger database collections. A number of open and commercial databases exist. Depending on the quality new metadata such as database IDs, InchiKeys, SMILES, error estimates, temperatures and other identifiers are included.
 
 
-
 **Publicly available**
 * **PhysProp** - The PhysProp DB within the EPA Episuite contains a collection of pka values and SMILES and CAS numbers [[LINK]](https://www.epa.gov/tsca-screening-tools/download-epi-suitetm-estimation-program-interface-v411)
 
@@ -10,4 +9,11 @@ Many pka values have been published in the literature and were subsequently coll
 * **OpenEye** pka database - collection from the literature [[LINK]](https://www.eyesopen.com/database-pka-data)
 
 
+***
+
+<p align="center">
+  <img   src="https://user-images.githubusercontent.com/2569565/64897794-7d966900-d639-11e9-84f6-9e1574644db8.png">
+</p>
+
+PhysProp database with thousands of pka values is contained within the EPA EPI suite
 
