@@ -4,3 +4,8 @@ Links for a number of tools, databases, websites, literature and information rel
 * Jaguar pka - The Role of Conformations in DFT-based pKa Prediction [[LINK]](https://www.schrodinger.com/science-articles/role-conformations-dft-based-pka-prediction)
 
 
+
+***
+
+**Local repository links**
+* DataWarrior pka collection [[LINK]](https://github.com/tobigithub/pka-calculations/tree/master/datawarrior)
