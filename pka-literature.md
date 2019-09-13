@@ -5,3 +5,5 @@ There is a large number of publications related to pka predictions, this is a li
 * **Quantum Chemical Calculation of pKas of Environmentally Relevant Functional Groups:Carboxylic Acids, Amines and Thiols in Aqueous Solution** - uses a scaled solvent-accessible surface (SMD(sSAS)) and DFT for calculation of pka values [[DOI]](https://doi.org/10.1021/acs.jpca.8b01751) [[PDF]](https://www.osti.gov/pages/servlets/purl/1459306) input Gaussian and NWChem files can be created here [[LINK]]()
 
 * **Quantum Chemical Prediction of pKa Values of Cationic Ion-Exchange Groups in Polymer Electrolyte Membranes** -  comparison of quantum chemical methods (B3LYP, M06, M06-2X, MP2, CCSD(T)) also includes solvation models (SMD, CPCM, IEFPCM) [[LINK]](https://www.osti.gov/pages/servlets/purl/1458374)
+
+* **Quantum Chemistry for Solvated Molecules on Graphical Processing Units Using Polarizable Continuum Models** - deals with a potentially 100x-faster way of calculating pka values using GPUs and the TeraChem software [[DOI]](https://doi.org/10.1021/acs.jctc.5b00370) [[LINK]](https://arxiv.org/ftp/arxiv/papers/1505/1505.07851.pdf)
