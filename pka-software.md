@@ -6,6 +6,7 @@ Software tools are divided in classical cheminformatics approaches, ab-initio qu
 * COSMOquick - a hybrid using a database of calculated quantum chemical data to predict pka values [[LINK]](http://www.cosmologic.de/products/cosmoquick.html)
 * CompuDrug pkalc - empirical solution for pka prediction (PALLAS) [[LINK]](https://www.compudrug.com/pkalc)
 * MOKA - pka prediction from Molecular Discovery [[LINK]](https://www.moldiscovery.com/software/moka/)
+* ACDLabs pka - pka prediction tool utilizing large database of experimental values [[LINK]]()
 
 ***
 
