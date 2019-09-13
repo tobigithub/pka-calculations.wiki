@@ -1,4 +1,4 @@
-Software tools are divided in classical cheminformatics approaches, ab-initio quantum chemical tools and hybrids thereof. In terms of accuracy of prediction unknown datasets have to be used with large diverse and compound sets to perform proper validations. 
+Software tools are divided in classical cheminformatics approaches, ab-initio quantum chemical tools and hybrids thereof. In terms of accuracy of prediction, unknown datasets have to be used with large diverse and compound sets to perform proper validations. 
 
 **Cheminformatics tools**
 * Schrodinger EPIK - empirical prediction of pka values [[LINK]](https://www.schrodinger.com/epik)
