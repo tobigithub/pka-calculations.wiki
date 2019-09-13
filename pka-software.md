@@ -1,9 +1,11 @@
 Software tools are divided in classical cheminformatics approaches, ab-initio quantum chemical tools and hybrids thereof. In terms of accuracy of prediction, unknown datasets have to be used with large diverse and compound sets to perform proper validations. 
-
+****
 **Cheminformatics tools**
 * Schrodinger EPIK - empirical prediction of pka values [[LINK]](https://www.schrodinger.com/epik)
 * ChemAxon Marvin - includes micro and macro site predictions and visualization tools [[LINK]](https://docs.chemaxon.com/display/docs/pKa+Plugin)
 * COSMOquick - a hybrid using a database of calculated quantum chemical data to predict pka values [[LINK]](http://www.cosmologic.de/products/cosmoquick.html)
+
+***
 
 **Quantum chemistry tools**
 * COSMO-RS - tool for fast computation of pka values [[LINK]](http://www.cosmologic.de/theory/cosmo-rs.html)
