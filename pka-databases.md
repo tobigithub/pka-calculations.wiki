@@ -1,4 +1,4 @@
-Many pka values have been published in the literature and were subsequently collected by researchers and curators in larger database collections. A number of open and commercial databases exist. Depending on the quality new metadata such as database IDs, InchiKeys, SMILES, errors and other identifiers are included.
+Many pka values have been published in the literature and were subsequently collected by researchers and curators in larger database collections. A number of open and commercial databases exist. Depending on the quality new metadata such as database IDs, InchiKeys, SMILES, error estimates, temperatures and other identifiers are included.
 
 **Publicly available**
 * EPA EPISUITE - this is a collection of pka values and SMILES and CAS numbers [[LINK]]()
