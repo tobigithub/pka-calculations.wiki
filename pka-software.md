@@ -11,5 +11,7 @@ Software tools are divided in classical cheminformatics approaches, ab-initio qu
 * COSMO-RS - tool for fast computation of pka values [[LINK]](http://www.cosmologic.de/theory/cosmo-rs.html)
 
 ***
-Figure showing the ChemAxon pka calculator with dissociation sites and ph-dependency curve
+
 ![](https://user-images.githubusercontent.com/2569565/64833630-8fbdcc00-d593-11e9-82db-5d28799bf0eb.png)
+
+Figure showing the ChemAxon pka calculator with dissociation sites and ph-dependency curve
