@@ -5,6 +5,7 @@ Software tools are divided in classical cheminformatics approaches, ab-initio qu
 * ChemAxon Marvin - includes micro and macro site predictions and visualization tools [[LINK]](https://docs.chemaxon.com/display/docs/pKa+Plugin)
 * COSMOquick - a hybrid using a database of calculated quantum chemical data to predict pka values [[LINK]](http://www.cosmologic.de/products/cosmoquick.html)
 * CompuDrug pkalc - empirical solution for pka prediction (PALLAS) [[LINK]](https://www.compudrug.com/pkalc)
+* MOKA - pka prediction from Molecular Discovery [[LINK]](https://www.moldiscovery.com/software/moka/)
 
 ***
 
