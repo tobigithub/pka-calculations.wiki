@@ -5,5 +5,5 @@ Many pka values have been published in the literature and were subsequently coll
 
 **Commercially available**
 * CAS - The ACS CAS DB has a number of experimental and predicted pka values, including rare compounds [[LINK]]()
-* OpenEye pka database - collection from the eliterature [[LINK]](https://www.eyesopen.com/database-pka-data)
+* OpenEye pka database - collection from the literature [[LINK]](https://www.eyesopen.com/database-pka-data)
 
