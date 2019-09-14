@@ -15,6 +15,7 @@ Software tools are divided in classical cheminformatics approaches, ab-initio qu
 * **Jaguar pka** - quantum chemical calculation of pka values - [[LINK]](https://www.schrodinger.com/jaguar)
 * **SCM** - The Amsterdam Modeling Suite contains a number of examples using empirical (cosmo-rs), semiempirical (MOPAC) and ab-initio examples for pka calculations [[MOPAC]](https://www.scm.com/doc/MOPAC/Examples/pKa.html) [[COSMO-RS]](https://www.scm.com/doc/Tutorials/COSMO-RS/pKa_values.html)
 * **MOPAC pka** - currently only for oxygen containing compounds using semiempirical methods (pm6) [[LINK]](http://www.openmopac.net/pKa_table.html)
+* **AquaMer** - a service for preparing Gaussian and NWChem input files [[LINK]](https://aquamer.ornl.gov/pka)
 ***
 
 ![](https://user-images.githubusercontent.com/2569565/64833630-8fbdcc00-d593-11e9-82db-5d28799bf0eb.png)
