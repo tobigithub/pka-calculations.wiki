@@ -5,7 +5,7 @@ Many pka values have been published in the literature and were subsequently coll
 
 **Publicly available**
 * **PhysProp** - The PhysProp DB within the EPA Episuite contains a collection of pka values and SMILES and CAS numbers [[LINK]](https://www.epa.gov/tsca-screening-tools/download-epi-suitetm-estimation-program-interface-v411)
-
+* **DataWarrior** pka collection [[LINK]](https://github.com/tobigithub/pka-calculations/tree/master/datawarrior)
 ***
 
 **Commercially available**
@@ -19,5 +19,6 @@ Many pka values have been published in the literature and were subsequently coll
   <img   src="https://user-images.githubusercontent.com/2569565/64897794-7d966900-d639-11e9-84f6-9e1574644db8.png">
 </p>
 
-PhysProp database with thousands of pka values is contained within the EPA EPI suite
-
+<p align="center">
+PhysProp database with thousand pka values is contained within the EPA EPI suite
+</p>
