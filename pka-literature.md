@@ -14,3 +14,4 @@ There is a large number of publications related to pka predictions, this is a li
 **Quick lookup tables**
 * **CRC Handbook** - DISSOCIATION CONSTANTS OF ORGANIC ACIDS AND BASES - contains several hundred pka values of the most common compounds [[LINK]](https://www.google.com/search?safe=active&q=CRC+DISSOCIATION+CONSTANTS+OF+ORGANIC+ACIDS+AND+BASES)
 * **EVANS pka table** - Collection of most common pka values in a quick lookup table [[LINK]](http://evans.rc.fas.harvard.edu/pdf/evans_pKa_table.pdf)
+* **Bordwell pka** - Reich pka tables for DMSO [[]](https://www.chem.wisc.edu/areas/reich/pkatable/)
