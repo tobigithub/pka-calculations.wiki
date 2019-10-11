@@ -5,14 +5,15 @@ Many pka values have been published in the literature and were subsequently coll
 
 **Publicly available**
 * **PhysProp** - The PhysProp DB within the EPA Episuite contains a collection of pka values and SMILES and CAS numbers [[LINK]](https://www.epa.gov/tsca-screening-tools/download-epi-suitetm-estimation-program-interface-v411)
-* **DataWarrior** pka collection [[LINK]](https://github.com/tobigithub/pka-calculations/tree/master/datawarrior)
+* **DataWarrior** 8,000 pka  values [[LINK]](https://github.com/tobigithub/pka-calculations/tree/master/datawarrior) [[Software]](http://www.openmolecules.org/datawarrior/)
+
 ***
 
 **Commercially available**
 * **CAS** - The ACS CAS DB has a number of experimental and predicted pka values, including rare compounds [[LINK]]()
 * **OpenEye** pka database - collection from the literature [[LINK]](https://www.eyesopen.com/database-pka-data)
 * **Beilstein/Reaxys** - collection of pka values (Dissociation Exponent (pK) DE.DE) [[LINK]](https://service.elsevier.com/app/answers/detail/a_id/28069/supporthub/reaxys/~/how-can-i-filter-on-pk-or-pka-values-of-a-substance%3F/) 
-
+* **BioByte** - 14,000 pka values from the Thor database [[LINK]](http://www.biobyte.com)
 
 ***
 
