@@ -13,7 +13,7 @@ Many pka values have been published in the literature and were subsequently coll
 * **CAS** - The ACS CAS DB has a number of experimental and predicted pka values, including rare compounds [[LINK]]()
 * **OpenEye** pka database - collection from the literature [[LINK]](https://www.eyesopen.com/database-pka-data)
 * **Beilstein/Reaxys** - collection of pka values (Dissociation Exponent (pK) DE.DE) [[LINK]](https://service.elsevier.com/app/answers/detail/a_id/28069/supporthub/reaxys/~/how-can-i-filter-on-pk-or-pka-values-of-a-substance%3F/) 
-* **BioByte** - 14,000 pka values from the Thor database [[LINK]](http://www.biobyte.com)
+* **BioByte** - 14,000 pka values from the MedChem/Thor database [[LINK]](http://www.biobyte.com)
 
 ***
 
