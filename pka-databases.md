@@ -6,7 +6,8 @@ Many pka values have been published in the literature and were subsequently coll
 **Publicly available**
 * **PhysProp** - The PhysProp DB within the EPA Episuite contains a collection of pka values and SMILES and CAS numbers [[LINK]](https://www.epa.gov/tsca-screening-tools/download-epi-suitetm-estimation-program-interface-v411)
 * **DataWarrior** 8,000 pka  values [[LINK]](https://github.com/tobigithub/pka-calculations/tree/master/datawarrior) [[Software]](http://www.openmolecules.org/datawarrior/)
-* **Aqua-Mer** - A selection of 392 pKa values from the ORNL Aqua-Mer database [[LINK]](https://aquamer.ornl.gov/expdata/pka/)
+* **Aqua-Mer** - A selection of 392 pKa values from the ORNL Aqua-Mer database [[LINK]](https://aquamer.ornl.gov/expdata/pka/) 
+* **iBond database** - A collection of 30,000 pKa values from Tsinghua and Nankei University [[LINK]](http://ibond.nankai.edu.cn/)
 ***
 
 **Commercially available**
