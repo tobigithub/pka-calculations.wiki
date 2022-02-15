@@ -8,7 +8,7 @@ There is a large number of publications related to pka predictions, this is a li
 
 * **Quantum Chemistry for Solvated Molecules on Graphical Processing Units Using Polarizable Continuum Models** - deals with a potentially 100x-faster way of calculating pka values using GPUs and the TeraChem software [[DOI]](https://doi.org/10.1021/acs.jctc.5b00370) [[LINK]](https://arxiv.org/ftp/arxiv/papers/1505/1505.07851.pdf)
 
-* **Open-source QSAR models for pKa prediction using multiple machine learning approaches** - model of pka predictions obtained from 7912 chemicals from DataWarrior [[DOI]](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-019-0384-1)
+* **Open-source QSAR models for pKa prediction using multiple machine learning approaches** - model of pka predictions obtained from 7912 chemicals from DataWarrior (Opera) [[DOI]](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-019-0384-1)
 
 
 ***
