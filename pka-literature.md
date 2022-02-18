@@ -10,6 +10,7 @@ There is a large number of publications related to pka predictions, this is a li
 
 * **Open-source QSAR models for pKa prediction using multiple machine learning approaches** - model of pka predictions obtained from 7912 chemicals from DataWarrior (Opera) [[DOI]](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-019-0384-1)
 
+* **Machine learning meets pKa** - macroscopic pKa prediction for monoprotic compounds using RDKit and xgboost [[LINK]](https://f1000research.com/articles/9-113)
 
 ***
 
