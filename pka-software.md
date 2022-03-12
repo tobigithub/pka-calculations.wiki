@@ -8,6 +8,7 @@ Software tools are divided in classical cheminformatics approaches, ab-initio qu
 * **MOKA** - pka prediction from Molecular Discovery [[LINK]](https://www.moldiscovery.com/software/moka/)
 * **ACDLabs pka** - pka prediction tool utilizing large database of experimental values [[LINK]]()
 * **NIEHS Opera** - allows for calculation of pka values [[LINK]](https://github.com/NIEHS/OPERA)
+* **MolGpka** - webserver for quick pka prediction [[LINK]](https://github.com/Xundrug/MolGpKa)
 
 ***
 
